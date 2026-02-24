@@ -1,0 +1,23 @@
+# ninja log v5
+1	323	7936309773501547	CMakeFiles/lamemp3.dir/src/main/cpp/lamemp3/VbrTag.c.o	18be8f3aa328b5cf
+24	362	7936309774030107	CMakeFiles/lamemp3.dir/src/main/cpp/lamemp3/fft.c.o	c3e153d5fbf89b4f
+11	371	7936309774139818	CMakeFiles/lamemp3.dir/src/main/cpp/SimpleLame.cpp.o	361bfa42ff1dd8ee
+31	408	7936309774319345	CMakeFiles/lamemp3.dir/src/main/cpp/lamemp3/encoder.c.o	fde579001a9251af
+17	434	7936309774369210	CMakeFiles/lamemp3.dir/src/main/cpp/lamemp3/bitstream.c.o	4b63dd9bc06fc0ff
+38	466	7936309774079979	CMakeFiles/lamemp3.dir/src/main/cpp/lamemp3/lame.c.o	61432f09dc3da1ae
+372	552	7936309775301795	CMakeFiles/lamemp3.dir/src/main/cpp/lamemp3/mpglib_interface.c.o	6f1fe6364880c25d
+362	601	7936309776219350	CMakeFiles/lamemp3.dir/src/main/cpp/lamemp3/gain_analysis.c.o	5a8bead4bc4f465c
+325	639	7936309776438769	CMakeFiles/lamemp3.dir/src/main/cpp/lamemp3/id3tag.c.o	fab9d58fd4f7b44
+408	659	7936309776648203	CMakeFiles/lamemp3.dir/src/main/cpp/lamemp3/newmdct.c.o	c4e1c88c638de1cc
+553	752	7936309778099412	CMakeFiles/lamemp3.dir/src/main/cpp/lamemp3/presets.c.o	fb5f1ea4ec152827
+434	813	7936309777750348	CMakeFiles/lamemp3.dir/src/main/cpp/lamemp3/psymodel.c.o	f64c216f030c6ba5
+467	841	7936309778892371	CMakeFiles/lamemp3.dir/src/main/cpp/lamemp3/quantize.c.o	8322ab1aaf8044cb
+601	917	7936309779191577	CMakeFiles/lamemp3.dir/src/main/cpp/lamemp3/quantize_pvt.c.o	bb624c76a6459194
+660	941	7936309778752745	CMakeFiles/lamemp3.dir/src/main/cpp/lamemp3/reservoir.c.o	f5a2eb8a23408846
+639	983	7936309779919633	CMakeFiles/lamemp3.dir/src/main/cpp/lamemp3/set_get.c.o	16ae55d875b117c7
+753	1000	7936309780248750	CMakeFiles/lamemp3.dir/src/main/cpp/lamemp3/util.c.o	1422e340c2ecb3bb
+841	1015	7936309780612964	CMakeFiles/lamemp3.dir/src/main/cpp/lamemp3/tables.c.o	46f4ccdd48128649
+814	1072	7936309780822392	CMakeFiles/lamemp3.dir/src/main/cpp/lamemp3/takehiro.c.o	5cb5499ba651a1e0
+943	1098	7936309781570408	CMakeFiles/lamemp3.dir/src/main/cpp/lamemp3/version.c.o	9a0d4b1079fc8369
+917	1154	7936309782243730	CMakeFiles/lamemp3.dir/src/main/cpp/lamemp3/vbrquantize.c.o	e819cdf0a48cf8ff
+1154	1441	7936309785240866	../../../../build/intermediates/cxx/Debug/83z286k4/obj/x86_64/liblamemp3.so	523d68e85d188fbf

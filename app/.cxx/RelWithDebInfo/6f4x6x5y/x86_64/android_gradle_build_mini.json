@@ -1,0 +1,27 @@
+{
+  "buildFiles": [
+    "C:\\Users\\Rashid_Bilal\\Downloads\\LameMp3ForAndroid-master\\LameMp3ForAndroid-master\\app\\CMakeLists.txt"
+  ],
+  "cleanCommandsComponents": [
+    [
+      "C:\\Users\\Rashid_Bilal\\AppData\\Local\\Android\\Sdk\\cmake\\3.22.1\\bin\\ninja.exe",
+      "-C",
+      "C:\\Users\\Rashid_Bilal\\Downloads\\LameMp3ForAndroid-master\\LameMp3ForAndroid-master\\app\\.cxx\\RelWithDebInfo\\6f4x6x5y\\x86_64",
+      "clean"
+    ]
+  ],
+  "buildTargetsCommandComponents": [
+    "C:\\Users\\Rashid_Bilal\\AppData\\Local\\Android\\Sdk\\cmake\\3.22.1\\bin\\ninja.exe",
+    "-C",
+    "C:\\Users\\Rashid_Bilal\\Downloads\\LameMp3ForAndroid-master\\LameMp3ForAndroid-master\\app\\.cxx\\RelWithDebInfo\\6f4x6x5y\\x86_64",
+    "{LIST_OF_TARGETS_TO_BUILD}"
+  ],
+  "libraries": {
+    "lamemp3::@6890427a1f51a3e7e1df": {
+      "artifactName": "lamemp3",
+      "abi": "x86_64",
+      "output": "C:\\Users\\Rashid_Bilal\\Downloads\\LameMp3ForAndroid-master\\LameMp3ForAndroid-master\\app\\build\\intermediates\\cxx\\RelWithDebInfo\\6f4x6x5y\\obj\\x86_64\\liblamemp3.so",
+      "runtimeFiles": []
+    }
+  }
+}

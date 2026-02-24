@@ -1,0 +1,3 @@
+C:/Users/Rashid_Bilal/Downloads/LameMp3ForAndroid-master/LameMp3ForAndroid-master/app/.cxx/Debug/83z286k4/arm64-v8a/CMakeFiles/lamemp3.dir
+C:/Users/Rashid_Bilal/Downloads/LameMp3ForAndroid-master/LameMp3ForAndroid-master/app/.cxx/Debug/83z286k4/arm64-v8a/CMakeFiles/edit_cache.dir
+C:/Users/Rashid_Bilal/Downloads/LameMp3ForAndroid-master/LameMp3ForAndroid-master/app/.cxx/Debug/83z286k4/arm64-v8a/CMakeFiles/rebuild_cache.dir
